@@ -1,4 +1,10 @@
-# 触达 · iOS 演示骨架
+# 触点营销 · Chudian Marketing
+
+![触点营销原创品牌插图](assets/brand-cover.jpg)
+
+人群、方案、审批与数据的本地 iOS 演示。基于现有「触达」演示工程进行品牌定制，原工程标识保持兼容。
+
+> 2026-10-18 品牌更新：新增封面与独立图标，手机显示名称调整为「触点营销」。下文阶段记录属于历史基线，不代表本次重新完成全部运行验收。
 
 > **2026/10/11 A 阶段更新**：人群模块已实现可编辑的本地演示；共享 DemoSession、版本快照与统一重置已接线。B/C/D 页面仍为原只读骨架，以下原始骨架说明作为基线保留。实际交付/逐项结果/限制请看 [A_AUDIENCE_DELIVERY.md](Docs/DeveloperTasks/A_AUDIENCE_DELIVERY.md)。本机 Xcode 27.0 generic Simulator SDK 构建通过，纯逻辑检查通过；没有已安装 iOS 运行时，尚未完成 UI 运行验收。
 
@@ -10,7 +16,7 @@
 | --- | --- |
 | 工程、Target、共享 Scheme | `TouchMarketingDemo` |
 | Bundle Identifier | `com.touchmarketing.demo` |
-| 手机显示名称 | 触达 Demo |
+| 手机显示名称 | 触点营销 |
 | 最低系统 | iOS 17.0 |
 | 设备与方向 | iPhone，竖屏 |
 | 语言与框架 | Swift、SwiftUI，Swift 5 语言模式 |
@@ -77,11 +83,11 @@ xcodebuild -project TouchMarketingDemo.xcodeproj \
 
 ## GitHub 与克隆
 
-现有仓库：[iceflying6397/demo](https://github.com/iceflying6397/demo)。仓库根对应本机demo目录，包含App、产品说明副本、全部协作文档和开发任务；排除构建缓存及个人设置。
+本仓库：[qhe85266-cyber/chudian-marketing-ios](https://github.com/qhe85266-cyber/chudian-marketing-ios)。上游来源：[iceflying6397/demo](https://github.com/iceflying6397/demo)。仓库根对应本机demo目录，包含App、产品说明副本、全部协作文档和开发任务；排除构建缓存及个人设置。
 
 ```sh
-git clone https://github.com/iceflying6397/demo.git
-cd demo
+git clone https://github.com/qhe85266-cyber/chudian-marketing-ios.git
+cd chudian-marketing-ios
 open TouchMarketingDemo.xcodeproj
 ```
 
@@ -101,3 +107,7 @@ GitHub现有可见性和main分支保持原配置。骨架搭建阶段按当时�
 已完成 generic iOS Simulator（arm64／x86_64）及 iPhone 17（iOS 26.5）构建，均为 `BUILD SUCCEEDED`；已安装启动，并实际检查四个 Tab、详情入口、系统返回和四模块返回按钮。Xcode 已成功打开工程。
 
 完整结果与限制见 [DEMO_SCOPE.md](Docs/DEMO_SCOPE.md)。实际运行未覆盖 iOS 17 运行时、真机、小屏及大字体。项目仅用于本地演示；骨架阶段未创建 Git commit，本次仓库准备阶段根据用户要求保存并上传共享基线。
+
+## 来源与品牌
+
+原工程来自 [iceflying6397/demo](https://github.com/iceflying6397/demo)，保留代码与协作文档的来源；本次不改变原有许可状态或宣称底层实现为独立原创。详见 [品牌更新记录](BRANDING.md)。
